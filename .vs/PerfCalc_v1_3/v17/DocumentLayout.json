@@ -1,0 +1,89 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\gabri\\OneDrive - Universit\u00E0 di Napoli Federico II\\Desktop\\Prestazioni\\PerfCalc v1.3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{59A2A9A1-6A59-4FDA-AD6F-6F57B2CCD38F}|PerfCalc.csproj|C:\\Users\\gabri\\OneDrive - Universit\u00E0 di Napoli Federico II\\Desktop\\Prestazioni\\PerfCalc v1.3\\form_to.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59A2A9A1-6A59-4FDA-AD6F-6F57B2CCD38F}|PerfCalc.csproj|solutionrelative:form_to.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59A2A9A1-6A59-4FDA-AD6F-6F57B2CCD38F}|PerfCalc.csproj|c:\\users\\gabri\\onedrive - universit\u00E0 di napoli federico ii\\desktop\\prestazioni\\perfcalc v1.3\\datastruct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59A2A9A1-6A59-4FDA-AD6F-6F57B2CCD38F}|PerfCalc.csproj|solutionrelative:datastruct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59A2A9A1-6A59-4FDA-AD6F-6F57B2CCD38F}|PerfCalc.csproj|C:\\Users\\gabri\\OneDrive - Universit\u00E0 di Napoli Federico II\\Desktop\\Prestazioni\\PerfCalc v1.3\\form_ground.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59A2A9A1-6A59-4FDA-AD6F-6F57B2CCD38F}|PerfCalc.csproj|solutionrelative:form_ground.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59A2A9A1-6A59-4FDA-AD6F-6F57B2CCD38F}|PerfCalc.csproj|c:\\users\\gabri\\onedrive - universit\u00E0 di napoli federico ii\\desktop\\prestazioni\\perfcalc v1.3\\form_results.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59A2A9A1-6A59-4FDA-AD6F-6F57B2CCD38F}|PerfCalc.csproj|solutionrelative:form_results.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form_TO.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\OneDrive - Universit\u00E0 di Napoli Federico II\\Desktop\\Prestazioni\\PerfCalc v1.3\\Form_TO.cs",
+              "RelativeDocumentMoniker": "Form_TO.cs",
+              "ToolTip": "C:\\Users\\gabri\\OneDrive - Universit\u00E0 di Napoli Federico II\\Desktop\\Prestazioni\\PerfCalc v1.3\\Form_TO.cs",
+              "RelativeToolTip": "Form_TO.cs",
+              "ViewState": "AQIAAN8AAAAAAAAAAAAhwO0AAABYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-09T19:29:14.124Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DataStruct.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\OneDrive - Universit\u00E0 di Napoli Federico II\\Desktop\\Prestazioni\\PerfCalc v1.3\\DataStruct.cs",
+              "RelativeDocumentMoniker": "DataStruct.cs",
+              "ToolTip": "C:\\Users\\gabri\\OneDrive - Universit\u00E0 di Napoli Federico II\\Desktop\\Prestazioni\\PerfCalc v1.3\\DataStruct.cs",
+              "RelativeToolTip": "DataStruct.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADUAAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-10T12:18:30.518Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form_Results.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\OneDrive - Universit\u00E0 di Napoli Federico II\\Desktop\\Prestazioni\\PerfCalc v1.3\\Form_Results.cs",
+              "RelativeDocumentMoniker": "Form_Results.cs",
+              "ToolTip": "C:\\Users\\gabri\\OneDrive - Universit\u00E0 di Napoli Federico II\\Desktop\\Prestazioni\\PerfCalc v1.3\\Form_Results.cs",
+              "RelativeToolTip": "Form_Results.cs",
+              "ViewState": "AQIAABgAAAAAAAAAAAAawDQAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-10T12:26:50.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form_Ground.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\OneDrive - Universit\u00E0 di Napoli Federico II\\Desktop\\Prestazioni\\PerfCalc v1.3\\Form_Ground.cs",
+              "RelativeDocumentMoniker": "Form_Ground.cs",
+              "ToolTip": "C:\\Users\\gabri\\OneDrive - Universit\u00E0 di Napoli Federico II\\Desktop\\Prestazioni\\PerfCalc v1.3\\Form_Ground.cs",
+              "RelativeToolTip": "Form_Ground.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAawBYAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-10T09:45:31.824Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\gabri\\OneDrive - Universit\u00E0 di Napoli Federico II\\Desktop\\Prestazioni\\PerfCalc v1.4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{59A2A9A1-6A59-4FDA-AD6F-6F57B2CCD38F}|PerfCalc.csproj|c:\\users\\gabri\\onedrive - universit\u00E0 di napoli federico ii\\desktop\\prestazioni\\perfcalc v1.4\\form_results.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59A2A9A1-6A59-4FDA-AD6F-6F57B2CCD38F}|PerfCalc.csproj|solutionrelative:form_results.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59A2A9A1-6A59-4FDA-AD6F-6F57B2CCD38F}|PerfCalc.csproj|c:\\users\\gabri\\onedrive - universit\u00E0 di napoli federico ii\\desktop\\prestazioni\\perfcalc v1.4\\form_results.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{59A2A9A1-6A59-4FDA-AD6F-6F57B2CCD38F}|PerfCalc.csproj|solutionrelative:form_results.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59A2A9A1-6A59-4FDA-AD6F-6F57B2CCD38F}|PerfCalc.csproj|c:\\users\\gabri\\onedrive - universit\u00E0 di napoli federico ii\\desktop\\prestazioni\\perfcalc v1.4\\form_to.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59A2A9A1-6A59-4FDA-AD6F-6F57B2CCD38F}|PerfCalc.csproj|solutionrelative:form_to.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59A2A9A1-6A59-4FDA-AD6F-6F57B2CCD38F}|PerfCalc.csproj|c:\\users\\gabri\\onedrive - universit\u00E0 di napoli federico ii\\desktop\\prestazioni\\perfcalc v1.4\\takeofffunction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59A2A9A1-6A59-4FDA-AD6F-6F57B2CCD38F}|PerfCalc.csproj|solutionrelative:takeofffunction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59A2A9A1-6A59-4FDA-AD6F-6F57B2CCD38F}|PerfCalc.csproj|c:\\users\\gabri\\onedrive - universit\u00E0 di napoli federico ii\\desktop\\prestazioni\\perfcalc v1.4\\form_to.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{59A2A9A1-6A59-4FDA-AD6F-6F57B2CCD38F}|PerfCalc.csproj|solutionrelative:form_to.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form_Results.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\OneDrive - Universit\u00E0 di Napoli Federico II\\Desktop\\Prestazioni\\PerfCalc v1.4\\Form_Results.cs",
+              "RelativeDocumentMoniker": "Form_Results.cs",
+              "ToolTip": "C:\\Users\\gabri\\OneDrive - Universit\u00E0 di Napoli Federico II\\Desktop\\Prestazioni\\PerfCalc v1.4\\Form_Results.cs",
+              "RelativeToolTip": "Form_Results.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-18T17:26:21.837Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form_Results.cs [Progettazione]",
+              "DocumentMoniker": "C:\\Users\\gabri\\OneDrive - Universit\u00E0 di Napoli Federico II\\Desktop\\Prestazioni\\PerfCalc v1.4\\Form_Results.cs",
+              "RelativeDocumentMoniker": "Form_Results.cs",
+              "ToolTip": "C:\\Users\\gabri\\OneDrive - Universit\u00E0 di Napoli Federico II\\Desktop\\Prestazioni\\PerfCalc v1.4\\Form_Results.cs [Progettazione]",
+              "RelativeToolTip": "Form_Results.cs [Progettazione]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-18T17:26:20.253Z",
+              "EditorCaption": " [Progettazione]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form_TO.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\OneDrive - Universit\u00E0 di Napoli Federico II\\Desktop\\Prestazioni\\PerfCalc v1.4\\Form_TO.cs",
+              "RelativeDocumentMoniker": "Form_TO.cs",
+              "ToolTip": "C:\\Users\\gabri\\OneDrive - Universit\u00E0 di Napoli Federico II\\Desktop\\Prestazioni\\PerfCalc v1.4\\Form_TO.cs",
+              "RelativeToolTip": "Form_TO.cs",
+              "ViewState": "AQIAANcCAAAAAAAAAAAswMgBAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-18T17:17:00.717Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form_TO.cs [Progettazione]",
+              "DocumentMoniker": "C:\\Users\\gabri\\OneDrive - Universit\u00E0 di Napoli Federico II\\Desktop\\Prestazioni\\PerfCalc v1.4\\Form_TO.cs",
+              "RelativeDocumentMoniker": "Form_TO.cs",
+              "ToolTip": "C:\\Users\\gabri\\OneDrive - Universit\u00E0 di Napoli Federico II\\Desktop\\Prestazioni\\PerfCalc v1.4\\Form_TO.cs [Progettazione]",
+              "RelativeToolTip": "Form_TO.cs [Progettazione]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-18T17:16:57.29Z",
+              "EditorCaption": " [Progettazione]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TakeOffFunction.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\OneDrive - Universit\u00E0 di Napoli Federico II\\Desktop\\Prestazioni\\PerfCalc v1.4\\TakeOffFunction.cs",
+              "RelativeDocumentMoniker": "TakeOffFunction.cs",
+              "ToolTip": "C:\\Users\\gabri\\OneDrive - Universit\u00E0 di Napoli Federico II\\Desktop\\Prestazioni\\PerfCalc v1.4\\TakeOffFunction.cs",
+              "RelativeToolTip": "TakeOffFunction.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAA+wCwBAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-18T17:16:19.906Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\gabri\\OneDrive - Universit\u00E0 di Napoli Federico II\\Desktop\\Dottorato\\Metodologie\\CFL\\NPDec\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{59A2A9A1-6A59-4FDA-AD6F-6F57B2CCD38F}|NPDec.csproj|c:\\users\\gabri\\onedrive - universit\u00E0 di napoli federico ii\\desktop\\dottorato\\metodologie\\cfl\\npdec\\perfofunction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59A2A9A1-6A59-4FDA-AD6F-6F57B2CCD38F}|NPDec.csproj|solutionrelative:perfofunction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59A2A9A1-6A59-4FDA-AD6F-6F57B2CCD38F}|NPDec.csproj|C:\\Users\\gabri\\OneDrive - Universit\u00E0 di Napoli Federico II\\Desktop\\Dottorato\\Metodologie\\CFL\\NPDec\\form_lg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{59A2A9A1-6A59-4FDA-AD6F-6F57B2CCD38F}|NPDec.csproj|solutionrelative:form_lg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59A2A9A1-6A59-4FDA-AD6F-6F57B2CCD38F}|VISTA.csproj|c:\\users\\gabri\\onedrive - universit\u00E0 di napoli federico ii\\desktop\\dottorato\\metodologie\\cfl\\npdec\\form_start.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{59A2A9A1-6A59-4FDA-AD6F-6F57B2CCD38F}|VISTA.csproj|solutionrelative:form_start.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59A2A9A1-6A59-4FDA-AD6F-6F57B2CCD38F}|VISTA.csproj|c:\\users\\gabri\\onedrive - universit\u00E0 di napoli federico ii\\desktop\\dottorato\\metodologie\\cfl\\npdec\\form_start.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59A2A9A1-6A59-4FDA-AD6F-6F57B2CCD38F}|VISTA.csproj|solutionrelative:form_start.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59A2A9A1-6A59-4FDA-AD6F-6F57B2CCD38F}|NPDec.csproj|C:\\Users\\gabri\\OneDrive - Universit\u00E0 di Napoli Federico II\\Desktop\\Dottorato\\Metodologie\\CFL\\NPDec\\form_to.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{59A2A9A1-6A59-4FDA-AD6F-6F57B2CCD38F}|NPDec.csproj|solutionrelative:form_to.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form_Start.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\OneDrive - Universit\u00E0 di Napoli Federico II\\Desktop\\Dottorato\\Metodologie\\CFL\\NPDec\\Form_Start.Designer.cs",
+              "RelativeDocumentMoniker": "Form_Start.Designer.cs",
+              "ToolTip": "C:\\Users\\gabri\\OneDrive - Universit\u00E0 di Napoli Federico II\\Desktop\\Dottorato\\Metodologie\\CFL\\NPDec\\Form_Start.Designer.cs",
+              "RelativeToolTip": "Form_Start.Designer.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAvwBMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-31T15:23:48.718Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form_Start.cs [Progettazione]",
+              "DocumentMoniker": "C:\\Users\\gabri\\OneDrive - Universit\u00E0 di Napoli Federico II\\Desktop\\Dottorato\\Metodologie\\CFL\\NPDec\\Form_Start.cs",
+              "RelativeDocumentMoniker": "Form_Start.cs",
+              "ToolTip": "C:\\Users\\gabri\\OneDrive - Universit\u00E0 di Napoli Federico II\\Desktop\\Dottorato\\Metodologie\\CFL\\NPDec\\Form_Start.cs [Progettazione]",
+              "RelativeToolTip": "Form_Start.cs [Progettazione]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-31T15:23:28.668Z",
+              "EditorCaption": " [Progettazione]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PerfoFunction.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\OneDrive - Universit\u00E0 di Napoli Federico II\\Desktop\\Dottorato\\Metodologie\\CFL\\NPDec\\PerfoFunction.cs",
+              "RelativeDocumentMoniker": "PerfoFunction.cs",
+              "ToolTip": "C:\\Users\\gabri\\OneDrive - Universit\u00E0 di Napoli Federico II\\Desktop\\Dottorato\\Metodologie\\CFL\\NPDec\\PerfoFunction.cs",
+              "RelativeToolTip": "PerfoFunction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-27T10:57:32.794Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form_LG.cs [Progettazione]",
+              "DocumentMoniker": "C:\\Users\\gabri\\OneDrive - Universit\u00E0 di Napoli Federico II\\Desktop\\Dottorato\\Metodologie\\CFL\\NPDec\\Form_LG.cs",
+              "RelativeDocumentMoniker": "Form_LG.cs",
+              "ToolTip": "C:\\Users\\gabri\\OneDrive - Universit\u00E0 di Napoli Federico II\\Desktop\\Dottorato\\Metodologie\\CFL\\NPDec\\Form_LG.cs [Progettazione]",
+              "RelativeToolTip": "Form_LG.cs [Progettazione]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-27T10:06:15.653Z",
+              "EditorCaption": " [Progettazione]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form_TO.cs [Progettazione]",
+              "DocumentMoniker": "C:\\Users\\gabri\\OneDrive - Universit\u00E0 di Napoli Federico II\\Desktop\\Dottorato\\Metodologie\\CFL\\NPDec\\Form_TO.cs",
+              "RelativeDocumentMoniker": "Form_TO.cs",
+              "ToolTip": "C:\\Users\\gabri\\OneDrive - Universit\u00E0 di Napoli Federico II\\Desktop\\Dottorato\\Metodologie\\CFL\\NPDec\\Form_TO.cs [Progettazione]",
+              "RelativeToolTip": "Form_TO.cs [Progettazione]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-27T10:06:02.205Z",
+              "EditorCaption": " [Progettazione]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

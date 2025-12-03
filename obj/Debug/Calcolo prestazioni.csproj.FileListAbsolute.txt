@@ -1,0 +1,19 @@
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\Calcolo prestazioni\bin\Debug\Resources\CL_alpha.csv
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\Calcolo prestazioni\bin\Debug\Resources\KTAS_mubreaking.csv
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\Calcolo prestazioni\bin\Debug\Resources\KTAS_T.csv
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\Calcolo prestazioni\bin\Debug\MathNet.Numerics.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\Calcolo prestazioni\bin\Debug\System.ValueTuple.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\Calcolo prestazioni\bin\Debug\MathNet.Numerics.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\Calcolo prestazioni\bin\Debug\System.ValueTuple.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\Calcolo prestazioni\obj\Debug\Calcolo prestazioni.csproj.AssemblyReference.cache
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\Calcolo prestazioni\obj\Debug\Calcolo prestazioni.csproj.GenerateResource.cache
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\Calcolo prestazioni\obj\Debug\Calcolo prestazioni.csproj.CoreCompileInputs.cache
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\Calcolo prestazioni\obj\Debug\Calcolo .7963C65B.Up2Date
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\Calcolo prestazioni\obj\Debug\PerfCalc.Properties.Resources.resources
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\Calcolo prestazioni\bin\Debug\PerfCalc.exe.config
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\Calcolo prestazioni\bin\Debug\PerfCalc.exe
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\Calcolo prestazioni\bin\Debug\PerfCalc.pdb
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\Calcolo prestazioni\obj\Debug\PerfCalc.exe
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\Calcolo prestazioni\obj\Debug\PerfCalc.pdb
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\Calcolo prestazioni\obj\Debug\PerfCalc.Form_TO.resources
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\Calcolo prestazioni\obj\Debug\PerfCalc.Form_Ground.resources

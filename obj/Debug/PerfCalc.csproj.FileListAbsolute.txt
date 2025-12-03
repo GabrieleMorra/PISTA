@@ -1,0 +1,327 @@
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\Calcolo prestazioni\bin\Debug\Resources\CL_alpha.csv
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\Calcolo prestazioni\bin\Debug\Resources\KTAS_mubreaking.csv
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\Calcolo prestazioni\bin\Debug\Resources\KTAS_T.csv
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\Calcolo prestazioni\bin\Debug\PerfCalc.exe.config
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\Calcolo prestazioni\bin\Debug\PerfCalc.exe
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\Calcolo prestazioni\bin\Debug\PerfCalc.pdb
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\Calcolo prestazioni\bin\Debug\MathNet.Numerics.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\Calcolo prestazioni\bin\Debug\System.ValueTuple.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\Calcolo prestazioni\bin\Debug\MathNet.Numerics.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\Calcolo prestazioni\bin\Debug\System.ValueTuple.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\Calcolo prestazioni\obj\Debug\PerfCalc.csproj.AssemblyReference.cache
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\Calcolo prestazioni\obj\Debug\PerfCalc.Form_Start.resources
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\Calcolo prestazioni\obj\Debug\PerfCalc.Form_TO.resources
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\Calcolo prestazioni\obj\Debug\PerfCalc.Form_Ground.resources
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\Calcolo prestazioni\obj\Debug\PerfCalc.Properties.Resources.resources
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\Calcolo prestazioni\obj\Debug\PerfCalc.csproj.GenerateResource.cache
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\Calcolo prestazioni\obj\Debug\PerfCalc.csproj.CoreCompileInputs.cache
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\Calcolo prestazioni\obj\Debug\PerfCalc.csproj.Up2Date
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\Calcolo prestazioni\obj\Debug\PerfCalc.exe
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\Calcolo prestazioni\obj\Debug\PerfCalc.pdb
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\Calcolo prestazioni\obj\Debug\PerfCalc.Form_Results.resources
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\Calcolo prestazioni\bin\Debug\EPPlus.Interfaces.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\Calcolo prestazioni\bin\Debug\EPPlus.System.Drawing.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\Calcolo prestazioni\bin\Debug\Microsoft.IO.RecyclableMemoryStream.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\Calcolo prestazioni\bin\Debug\System.Buffers.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\Calcolo prestazioni\bin\Debug\System.ComponentModel.Annotations.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\Calcolo prestazioni\bin\Debug\System.Memory.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\Calcolo prestazioni\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\Calcolo prestazioni\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\Calcolo prestazioni\bin\Debug\Microsoft.IO.RecyclableMemoryStream.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\Calcolo prestazioni\bin\Debug\System.Buffers.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\Calcolo prestazioni\bin\Debug\System.Memory.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\Calcolo prestazioni\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\Calcolo prestazioni\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\Calcolo prestazioni\obj\Debug\PerfCalc.Form_OEI.resources
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.2\bin\Debug\Resources\CL_alpha.csv
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.2\bin\Debug\Resources\KTAS_mubreaking.csv
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.2\bin\Debug\Resources\KTAS_T.csv
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.2\bin\Debug\PerfCalc.exe.config
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.2\bin\Debug\PerfCalc.exe
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.2\bin\Debug\PerfCalc.pdb
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.2\bin\Debug\EPPlus.Interfaces.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.2\bin\Debug\MathNet.Numerics.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.2\bin\Debug\Microsoft.IO.RecyclableMemoryStream.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.2\bin\Debug\System.Buffers.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.2\bin\Debug\System.ComponentModel.Annotations.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.2\bin\Debug\System.Memory.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.2\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.2\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.2\bin\Debug\System.ValueTuple.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.2\bin\Debug\MathNet.Numerics.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.2\bin\Debug\Microsoft.IO.RecyclableMemoryStream.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.2\bin\Debug\System.Buffers.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.2\bin\Debug\System.Memory.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.2\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.2\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.2\bin\Debug\System.ValueTuple.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.2\obj\Debug\PerfCalc.csproj.AssemblyReference.cache
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.2\obj\Debug\PerfCalc.Form_OEI.resources
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.2\obj\Debug\PerfCalc.Form_Results.resources
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.2\obj\Debug\PerfCalc.Form_Start.resources
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.2\obj\Debug\PerfCalc.Form_TO.resources
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.2\obj\Debug\PerfCalc.Form_Ground.resources
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.2\obj\Debug\PerfCalc.Properties.Resources.resources
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.2\obj\Debug\PerfCalc.csproj.GenerateResource.cache
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.2\obj\Debug\PerfCalc.csproj.CoreCompileInputs.cache
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.2\obj\Debug\PerfCalc.csproj.Up2Date
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.2\obj\Debug\PerfCalc.exe
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.2\obj\Debug\PerfCalc.pdb
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.2\bin\Debug\Microsoft.VisualBasic.PowerPacks.Vs.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3\obj\Debug\PerfCalc.csproj.AssemblyReference.cache
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3\obj\Debug\PerfCalc.Form_OEI.resources
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3\obj\Debug\PerfCalc.Form_Results.resources
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3\obj\Debug\PerfCalc.Form_Start.resources
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3\obj\Debug\PerfCalc.Form_Ground.resources
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3\obj\Debug\PerfCalc.Properties.Resources.resources
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3\obj\Debug\PerfCalc.csproj.GenerateResource.cache
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3\obj\Debug\PerfCalc.csproj.CoreCompileInputs.cache
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3\obj\Debug\PerfCalc.exe
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3\obj\Debug\PerfCalc.pdb
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3\bin\Debug\Resources\CL_alpha.csv
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3\bin\Debug\Resources\KTAS_mubreaking.csv
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3\bin\Debug\Resources\KTAS_T.csv
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3\bin\Debug\PerfCalc.exe.config
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3\bin\Debug\PerfCalc.exe
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3\bin\Debug\PerfCalc.pdb
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3\bin\Debug\EPPlus.Interfaces.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3\bin\Debug\MathNet.Numerics.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3\bin\Debug\Microsoft.IO.RecyclableMemoryStream.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3\bin\Debug\Microsoft.VisualBasic.PowerPacks.Vs.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3\bin\Debug\System.Buffers.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3\bin\Debug\System.ComponentModel.Annotations.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3\bin\Debug\System.Memory.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3\bin\Debug\System.ValueTuple.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3\bin\Debug\MathNet.Numerics.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3\bin\Debug\Microsoft.IO.RecyclableMemoryStream.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3\bin\Debug\System.Buffers.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3\bin\Debug\System.Memory.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3\bin\Debug\System.ValueTuple.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3\obj\Debug\PerfCalc.Form_TO.resources
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3\obj\Debug\PerfCalc.csproj.Up2Date
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3 - Copia\bin\Debug\Resources\CL_alpha.csv
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3 - Copia\bin\Debug\Resources\KTAS_mubreaking.csv
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3 - Copia\bin\Debug\Resources\KTAS_T.csv
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3 - Copia\bin\Debug\PerfCalc.exe.config
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3 - Copia\bin\Debug\PerfCalc.exe
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3 - Copia\bin\Debug\PerfCalc.pdb
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3 - Copia\bin\Debug\EPPlus.Interfaces.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3 - Copia\bin\Debug\MathNet.Numerics.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3 - Copia\bin\Debug\Microsoft.IO.RecyclableMemoryStream.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3 - Copia\bin\Debug\Microsoft.VisualBasic.PowerPacks.Vs.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3 - Copia\bin\Debug\System.Buffers.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3 - Copia\bin\Debug\System.ComponentModel.Annotations.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3 - Copia\bin\Debug\System.Memory.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3 - Copia\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3 - Copia\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3 - Copia\bin\Debug\System.ValueTuple.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3 - Copia\bin\Debug\MathNet.Numerics.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3 - Copia\bin\Debug\Microsoft.IO.RecyclableMemoryStream.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3 - Copia\bin\Debug\System.Buffers.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3 - Copia\bin\Debug\System.Memory.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3 - Copia\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3 - Copia\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3 - Copia\bin\Debug\System.ValueTuple.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3 - Copia\obj\Debug\PerfCalc.csproj.AssemblyReference.cache
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3 - Copia\obj\Debug\PerfCalc.Form_OEI.resources
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3 - Copia\obj\Debug\PerfCalc.Form_Results.resources
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3 - Copia\obj\Debug\PerfCalc.Form_Start.resources
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3 - Copia\obj\Debug\PerfCalc.Form_TO.resources
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3 - Copia\obj\Debug\PerfCalc.Form_Ground.resources
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3 - Copia\obj\Debug\PerfCalc.Properties.Resources.resources
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3 - Copia\obj\Debug\PerfCalc.csproj.GenerateResource.cache
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3 - Copia\obj\Debug\PerfCalc.csproj.CoreCompileInputs.cache
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3 - Copia\obj\Debug\PerfCalc.csproj.Up2Date
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3 - Copia\obj\Debug\PerfCalc.exe
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.3 - Copia\obj\Debug\PerfCalc.pdb
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4 to refine results\bin\Debug\Resources\CL_alpha.csv
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4 to refine results\bin\Debug\Resources\KTAS_mubreaking.csv
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4 to refine results\bin\Debug\Resources\KTAS_T.csv
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4 to refine results\bin\Debug\PerfCalc.exe.config
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4 to refine results\bin\Debug\PerfCalc.exe
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4 to refine results\bin\Debug\PerfCalc.pdb
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4 to refine results\bin\Debug\EPPlus.Interfaces.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4 to refine results\bin\Debug\MathNet.Numerics.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4 to refine results\bin\Debug\Microsoft.IO.RecyclableMemoryStream.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4 to refine results\bin\Debug\Microsoft.VisualBasic.PowerPacks.Vs.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4 to refine results\bin\Debug\System.Buffers.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4 to refine results\bin\Debug\System.ComponentModel.Annotations.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4 to refine results\bin\Debug\System.Memory.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4 to refine results\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4 to refine results\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4 to refine results\bin\Debug\System.ValueTuple.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4 to refine results\bin\Debug\MathNet.Numerics.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4 to refine results\bin\Debug\Microsoft.IO.RecyclableMemoryStream.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4 to refine results\bin\Debug\System.Buffers.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4 to refine results\bin\Debug\System.Memory.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4 to refine results\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4 to refine results\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4 to refine results\bin\Debug\System.ValueTuple.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4 to refine results\obj\Debug\PerfCalc.csproj.AssemblyReference.cache
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4 to refine results\obj\Debug\PerfCalc.Form_OEI.resources
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4 to refine results\obj\Debug\PerfCalc.Form_Results.resources
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4 to refine results\obj\Debug\PerfCalc.Form_Start.resources
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4 to refine results\obj\Debug\PerfCalc.Form_TO.resources
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4 to refine results\obj\Debug\PerfCalc.Form_Ground.resources
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4 to refine results\obj\Debug\PerfCalc.Properties.Resources.resources
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4 to refine results\obj\Debug\PerfCalc.csproj.GenerateResource.cache
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4 to refine results\obj\Debug\PerfCalc.csproj.CoreCompileInputs.cache
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4 to refine results\obj\Debug\PerfCalc.csproj.Up2Date
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4 to refine results\obj\Debug\PerfCalc.exe
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4 to refine results\obj\Debug\PerfCalc.pdb
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4\bin\Debug\Resources\CL_alpha.csv
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4\bin\Debug\Resources\KTAS_mubreaking.csv
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4\bin\Debug\Resources\KTAS_T.csv
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4\bin\Debug\PerfCalc.exe.config
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4\bin\Debug\PerfCalc.exe
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4\bin\Debug\PerfCalc.pdb
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4\bin\Debug\EPPlus.Interfaces.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4\bin\Debug\MathNet.Numerics.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4\bin\Debug\Microsoft.IO.RecyclableMemoryStream.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4\bin\Debug\Microsoft.VisualBasic.PowerPacks.Vs.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4\bin\Debug\OxyPlot.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4\bin\Debug\System.Buffers.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4\bin\Debug\System.ComponentModel.Annotations.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4\bin\Debug\System.Memory.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4\bin\Debug\System.ValueTuple.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4\bin\Debug\MathNet.Numerics.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4\bin\Debug\Microsoft.IO.RecyclableMemoryStream.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4\bin\Debug\OxyPlot.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4\bin\Debug\System.Buffers.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4\bin\Debug\System.Memory.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4\bin\Debug\System.ValueTuple.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4\obj\Debug\PerfCalc.csproj.AssemblyReference.cache
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4\obj\Debug\PerfCalc.Form_OEI.resources
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4\obj\Debug\PerfCalc.Form_Results.resources
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4\obj\Debug\PerfCalc.Form_Start.resources
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4\obj\Debug\PerfCalc.Form_TO.resources
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4\obj\Debug\PerfCalc.Form_Ground.resources
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4\obj\Debug\PerfCalc.Properties.Resources.resources
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4\obj\Debug\PerfCalc.csproj.GenerateResource.cache
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4\obj\Debug\PerfCalc.csproj.CoreCompileInputs.cache
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4\obj\Debug\PerfCalc.csproj.Up2Date
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4\obj\Debug\PerfCalc.exe
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.4\obj\Debug\PerfCalc.pdb
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.5\bin\Debug\Resources\CL_alpha.csv
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.5\bin\Debug\Resources\KTAS_mubreaking.csv
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.5\bin\Debug\Resources\KTAS_T.csv
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.5\bin\Debug\PerfCalc.exe.config
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.5\bin\Debug\PerfCalc.exe
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.5\bin\Debug\PerfCalc.pdb
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.5\bin\Debug\EPPlus.Interfaces.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.5\bin\Debug\MathNet.Numerics.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.5\bin\Debug\Microsoft.IO.RecyclableMemoryStream.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.5\bin\Debug\Microsoft.VisualBasic.PowerPacks.Vs.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.5\bin\Debug\OxyPlot.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.5\bin\Debug\System.Buffers.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.5\bin\Debug\System.ComponentModel.Annotations.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.5\bin\Debug\System.Memory.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.5\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.5\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.5\bin\Debug\System.ValueTuple.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.5\bin\Debug\MathNet.Numerics.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.5\bin\Debug\Microsoft.IO.RecyclableMemoryStream.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.5\bin\Debug\OxyPlot.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.5\bin\Debug\System.Buffers.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.5\bin\Debug\System.Memory.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.5\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.5\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.5\bin\Debug\System.ValueTuple.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.5\obj\Debug\PerfCalc.csproj.AssemblyReference.cache
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.5\obj\Debug\PerfCalc.Form_OEI.resources
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.5\obj\Debug\PerfCalc.Form_Results.resources
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.5\obj\Debug\PerfCalc.Form_Start.resources
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.5\obj\Debug\PerfCalc.Form_TO.resources
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.5\obj\Debug\PerfCalc.Form_Ground.resources
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.5\obj\Debug\PerfCalc.Properties.Resources.resources
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.5\obj\Debug\PerfCalc.csproj.GenerateResource.cache
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.5\obj\Debug\PerfCalc.csproj.CoreCompileInputs.cache
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.5\obj\Debug\PerfCalc.csproj.Up2Date
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.5\obj\Debug\PerfCalc.exe
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.5\obj\Debug\PerfCalc.pdb
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.6\bin\Debug\Resources\CL_alpha.csv
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.6\bin\Debug\Resources\KTAS_mubreaking.csv
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.6\bin\Debug\Resources\KTAS_T.csv
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.6\bin\Debug\PerfCalc.exe.config
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.6\bin\Debug\PerfCalc.exe
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.6\bin\Debug\PerfCalc.pdb
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.6\bin\Debug\EPPlus.Interfaces.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.6\bin\Debug\MathNet.Numerics.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.6\bin\Debug\Microsoft.IO.RecyclableMemoryStream.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.6\bin\Debug\Microsoft.VisualBasic.PowerPacks.Vs.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.6\bin\Debug\OxyPlot.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.6\bin\Debug\System.Buffers.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.6\bin\Debug\System.ComponentModel.Annotations.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.6\bin\Debug\System.Memory.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.6\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.6\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.6\bin\Debug\System.ValueTuple.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.6\bin\Debug\MathNet.Numerics.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.6\bin\Debug\Microsoft.IO.RecyclableMemoryStream.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.6\bin\Debug\OxyPlot.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.6\bin\Debug\System.Buffers.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.6\bin\Debug\System.Memory.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.6\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.6\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.6\bin\Debug\System.ValueTuple.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.6\obj\Debug\PerfCalc.csproj.AssemblyReference.cache
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.6\obj\Debug\PerfCalc.Form_OEI.resources
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.6\obj\Debug\PerfCalc.Form_Results.resources
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.6\obj\Debug\PerfCalc.Form_Start.resources
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.6\obj\Debug\PerfCalc.Form_TO.resources
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.6\obj\Debug\PerfCalc.Form_Ground.resources
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.6\obj\Debug\PerfCalc.Properties.Resources.resources
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.6\obj\Debug\PerfCalc.csproj.GenerateResource.cache
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.6\obj\Debug\PerfCalc.csproj.CoreCompileInputs.cache
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.6\obj\Debug\PerfCalc.csproj.Up2Date
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.6\obj\Debug\PerfCalc.exe
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Prestazioni\PerfCalc v1.6\obj\Debug\PerfCalc.pdb
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Dottorato\Metodologie\CFL\PerfCalc v1.6\bin\Debug\Resources\CL_alpha.csv
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Dottorato\Metodologie\CFL\PerfCalc v1.6\bin\Debug\Resources\KTAS_mubreaking.csv
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Dottorato\Metodologie\CFL\PerfCalc v1.6\bin\Debug\Resources\KTAS_T.csv
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Dottorato\Metodologie\CFL\PerfCalc v1.6\bin\Debug\EPPlus.Interfaces.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Dottorato\Metodologie\CFL\PerfCalc v1.6\bin\Debug\MathNet.Numerics.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Dottorato\Metodologie\CFL\PerfCalc v1.6\bin\Debug\Microsoft.IO.RecyclableMemoryStream.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Dottorato\Metodologie\CFL\PerfCalc v1.6\bin\Debug\Microsoft.VisualBasic.PowerPacks.Vs.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Dottorato\Metodologie\CFL\PerfCalc v1.6\bin\Debug\System.Buffers.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Dottorato\Metodologie\CFL\PerfCalc v1.6\bin\Debug\System.ComponentModel.Annotations.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Dottorato\Metodologie\CFL\PerfCalc v1.6\bin\Debug\System.Memory.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Dottorato\Metodologie\CFL\PerfCalc v1.6\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Dottorato\Metodologie\CFL\PerfCalc v1.6\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Dottorato\Metodologie\CFL\PerfCalc v1.6\bin\Debug\System.ValueTuple.dll
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Dottorato\Metodologie\CFL\PerfCalc v1.6\bin\Debug\MathNet.Numerics.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Dottorato\Metodologie\CFL\PerfCalc v1.6\bin\Debug\Microsoft.IO.RecyclableMemoryStream.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Dottorato\Metodologie\CFL\PerfCalc v1.6\bin\Debug\OxyPlot.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Dottorato\Metodologie\CFL\PerfCalc v1.6\bin\Debug\System.Buffers.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Dottorato\Metodologie\CFL\PerfCalc v1.6\bin\Debug\System.Memory.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Dottorato\Metodologie\CFL\PerfCalc v1.6\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Dottorato\Metodologie\CFL\PerfCalc v1.6\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Dottorato\Metodologie\CFL\PerfCalc v1.6\bin\Debug\System.ValueTuple.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Dottorato\Metodologie\CFL\PerfCalc v1.6\obj\Debug\PerfCalc.csproj.AssemblyReference.cache
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Dottorato\Metodologie\CFL\PerfCalc v1.6\obj\Debug\PerfCalc.csproj.GenerateResource.cache
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Dottorato\Metodologie\CFL\PerfCalc v1.6\obj\Debug\PerfCalc.csproj.CoreCompileInputs.cache
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Dottorato\Metodologie\CFL\PerfCalc v1.6\obj\Debug\PerfCalc.csproj.Up2Date
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Dottorato\Metodologie\CFL\PerfCalc v1.6\bin\Debug\NPDec.exe.config
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Dottorato\Metodologie\CFL\PerfCalc v1.6\bin\Debug\NPDec.exe.manifest
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Dottorato\Metodologie\CFL\PerfCalc v1.6\bin\Debug\NPDec.application
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Dottorato\Metodologie\CFL\PerfCalc v1.6\bin\Debug\NPDec.exe
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Dottorato\Metodologie\CFL\PerfCalc v1.6\bin\Debug\NPDec.pdb
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Dottorato\Metodologie\CFL\PerfCalc v1.6\obj\Debug\NPDec.Form_OEI.resources
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Dottorato\Metodologie\CFL\PerfCalc v1.6\obj\Debug\NPDec.Form_Results.resources
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Dottorato\Metodologie\CFL\PerfCalc v1.6\obj\Debug\NPDec.Form_Start.resources
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Dottorato\Metodologie\CFL\PerfCalc v1.6\obj\Debug\NPDec.Form_TO.resources
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Dottorato\Metodologie\CFL\PerfCalc v1.6\obj\Debug\NPDec.Form_Ground.resources
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Dottorato\Metodologie\CFL\PerfCalc v1.6\obj\Debug\NPDec.Properties.Resources.resources
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Dottorato\Metodologie\CFL\PerfCalc v1.6\obj\Debug\NPDec.TrustInfo.xml
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Dottorato\Metodologie\CFL\PerfCalc v1.6\obj\Debug\NPDec.exe.manifest
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Dottorato\Metodologie\CFL\PerfCalc v1.6\obj\Debug\NPDec.application
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Dottorato\Metodologie\CFL\PerfCalc v1.6\obj\Debug\NPDec.exe
+C:\Users\gabri\OneDrive - Università di Napoli Federico II\Desktop\Dottorato\Metodologie\CFL\PerfCalc v1.6\obj\Debug\NPDec.pdb

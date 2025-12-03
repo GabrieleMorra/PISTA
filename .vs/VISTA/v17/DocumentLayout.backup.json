@@ -1,0 +1,155 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\gabri\\OneDrive - Universit\u00E0 di Napoli Federico II\\Desktop\\Dottorato\\Metodologie\\CFL\\VISTA\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{59A2A9A1-6A59-4FDA-AD6F-6F57B2CCD38F}|PISTA.csproj|c:\\users\\gabri\\onedrive - universit\u00E0 di napoli federico ii\\desktop\\dottorato\\metodologie\\cfl\\vista\\properties\\resources.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59A2A9A1-6A59-4FDA-AD6F-6F57B2CCD38F}|PISTA.csproj|solutionrelative:properties\\resources.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59A2A9A1-6A59-4FDA-AD6F-6F57B2CCD38F}|VISTA.csproj|C:\\Users\\gabri\\OneDrive - Universit\u00E0 di Napoli Federico II\\Desktop\\Dottorato\\Metodologie\\CFL\\VISTA\\form_start.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{59A2A9A1-6A59-4FDA-AD6F-6F57B2CCD38F}|VISTA.csproj|solutionrelative:form_start.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59A2A9A1-6A59-4FDA-AD6F-6F57B2CCD38F}|VISTA.csproj|c:\\users\\gabri\\onedrive - universit\u00E0 di napoli federico ii\\desktop\\dottorato\\metodologie\\cfl\\vista\\form_start.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59A2A9A1-6A59-4FDA-AD6F-6F57B2CCD38F}|VISTA.csproj|solutionrelative:form_start.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59A2A9A1-6A59-4FDA-AD6F-6F57B2CCD38F}|PISTA.csproj|c:\\users\\gabri\\onedrive - universit\u00E0 di napoli federico ii\\desktop\\dottorato\\metodologie\\cfl\\vista\\form_lg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59A2A9A1-6A59-4FDA-AD6F-6F57B2CCD38F}|PISTA.csproj|solutionrelative:form_lg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|PISTA||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59A2A9A1-6A59-4FDA-AD6F-6F57B2CCD38F}|VISTA.csproj|C:\\Users\\gabri\\OneDrive - Universit\u00E0 di Napoli Federico II\\Desktop\\Dottorato\\Metodologie\\CFL\\VISTA\\form_engine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59A2A9A1-6A59-4FDA-AD6F-6F57B2CCD38F}|VISTA.csproj|solutionrelative:form_engine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59A2A9A1-6A59-4FDA-AD6F-6F57B2CCD38F}|VISTA.csproj|C:\\Users\\gabri\\OneDrive - Universit\u00E0 di Napoli Federico II\\Desktop\\Dottorato\\Metodologie\\CFL\\VISTA\\form_start.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59A2A9A1-6A59-4FDA-AD6F-6F57B2CCD38F}|VISTA.csproj|solutionrelative:form_start.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59A2A9A1-6A59-4FDA-AD6F-6F57B2CCD38F}|VISTA.csproj|C:\\Users\\gabri\\OneDrive - Universit\u00E0 di Napoli Federico II\\Desktop\\Dottorato\\Metodologie\\CFL\\VISTA\\properties\\resources.resx||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{59A2A9A1-6A59-4FDA-AD6F-6F57B2CCD38F}|VISTA.csproj|solutionrelative:properties\\resources.resx||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59A2A9A1-6A59-4FDA-AD6F-6F57B2CCD38F}|PISTA.csproj|c:\\users\\gabri\\onedrive - universit\u00E0 di napoli federico ii\\desktop\\dottorato\\metodologie\\cfl\\vista\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|5e9a8ac2-4f34-4521-858f-4c248ba31532"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Resources.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\OneDrive - Universit\u00E0 di Napoli Federico II\\Desktop\\Dottorato\\Metodologie\\CFL\\VISTA\\Properties\\Resources.Designer.cs",
+              "RelativeDocumentMoniker": "Properties\\Resources.Designer.cs",
+              "ToolTip": "C:\\Users\\gabri\\OneDrive - Universit\u00E0 di Napoli Federico II\\Desktop\\Dottorato\\Metodologie\\CFL\\VISTA\\Properties\\Resources.Designer.cs",
+              "RelativeToolTip": "Properties\\Resources.Designer.cs",
+              "ViewState": "AgIAABEBAAAAAAAAAAAvwBoBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-04T13:41:48.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form_LG.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\OneDrive - Universit\u00E0 di Napoli Federico II\\Desktop\\Dottorato\\Metodologie\\CFL\\VISTA\\Form_LG.cs",
+              "RelativeDocumentMoniker": "Form_LG.cs",
+              "ToolTip": "C:\\Users\\gabri\\OneDrive - Universit\u00E0 di Napoli Federico II\\Desktop\\Dottorato\\Metodologie\\CFL\\VISTA\\Form_LG.cs",
+              "RelativeToolTip": "Form_LG.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAgwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-04T13:40:42.252Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PISTA",
+              "DocumentMoniker": "C:\\Users\\gabri\\OneDrive - Universit\u00E0 di Napoli Federico II\\Desktop\\Dottorato\\Metodologie\\CFL\\VISTA\\PISTA.csproj",
+              "RelativeDocumentMoniker": "PISTA.csproj",
+              "ToolTip": "C:\\Users\\gabri\\OneDrive - Universit\u00E0 di Napoli Federico II\\Desktop\\Dottorato\\Metodologie\\CFL\\VISTA\\PISTA.csproj",
+              "RelativeToolTip": "PISTA.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-02-04T13:40:18.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Resources.resx",
+              "DocumentMoniker": "C:\\Users\\gabri\\OneDrive - Universit\u00E0 di Napoli Federico II\\Desktop\\Dottorato\\Metodologie\\CFL\\VISTA\\Properties\\Resources.resx",
+              "RelativeDocumentMoniker": "Properties\\Resources.resx",
+              "ToolTip": "C:\\Users\\gabri\\OneDrive - Universit\u00E0 di Napoli Federico II\\Desktop\\Dottorato\\Metodologie\\CFL\\VISTA\\Properties\\Resources.resx",
+              "RelativeToolTip": "Properties\\Resources.resx",
+              "ViewState": "AgIAAJsAAAAAAAAAAAAUwKcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-01-31T17:06:14.255Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form_Start.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\OneDrive - Universit\u00E0 di Napoli Federico II\\Desktop\\Dottorato\\Metodologie\\CFL\\VISTA\\Form_Start.cs",
+              "RelativeDocumentMoniker": "Form_Start.cs",
+              "ToolTip": "C:\\Users\\gabri\\OneDrive - Universit\u00E0 di Napoli Federico II\\Desktop\\Dottorato\\Metodologie\\CFL\\VISTA\\Form_Start.cs",
+              "RelativeToolTip": "Form_Start.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAvwCcAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-31T15:45:12.224Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form_Engine.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\OneDrive - Universit\u00E0 di Napoli Federico II\\Desktop\\Dottorato\\Metodologie\\CFL\\VISTA\\Form_Engine.cs",
+              "RelativeDocumentMoniker": "Form_Engine.cs",
+              "ToolTip": "C:\\Users\\gabri\\OneDrive - Universit\u00E0 di Napoli Federico II\\Desktop\\Dottorato\\Metodologie\\CFL\\VISTA\\Form_Engine.cs",
+              "RelativeToolTip": "Form_Engine.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-31T15:35:42.491Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form_Start.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\OneDrive - Universit\u00E0 di Napoli Federico II\\Desktop\\Dottorato\\Metodologie\\CFL\\VISTA\\Form_Start.Designer.cs",
+              "RelativeDocumentMoniker": "Form_Start.Designer.cs",
+              "ToolTip": "C:\\Users\\gabri\\OneDrive - Universit\u00E0 di Napoli Federico II\\Desktop\\Dottorato\\Metodologie\\CFL\\VISTA\\Form_Start.Designer.cs",
+              "RelativeToolTip": "Form_Start.Designer.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAUwF4AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-31T15:33:46.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form_Start.cs [Progettazione]",
+              "DocumentMoniker": "C:\\Users\\gabri\\OneDrive - Universit\u00E0 di Napoli Federico II\\Desktop\\Dottorato\\Metodologie\\CFL\\VISTA\\Form_Start.cs",
+              "RelativeDocumentMoniker": "Form_Start.cs",
+              "ToolTip": "C:\\Users\\gabri\\OneDrive - Universit\u00E0 di Napoli Federico II\\Desktop\\Dottorato\\Metodologie\\CFL\\VISTA\\Form_Start.cs [Progettazione]",
+              "RelativeToolTip": "Form_Start.cs [Progettazione]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-31T15:33:43.849Z",
+              "EditorCaption": " [Progettazione]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
